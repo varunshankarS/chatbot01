@@ -4,20 +4,6 @@ Chat with any PDF.
 
 Easily upload the PDF documents you'd like to chat with. Instant answers. Ask questions, extract information, and summarize documents with AI. Sources included.
 
-### Tutorial -> https://www.youtube.com/watch?v=3aRc1ijrTVs
-
-Create app like [ChatPDF](https://www.thesamur.ai/chatpdf-alternative) or [PDF.ai](https://pdf.ai/) in less than 10 lines of code
-
-### Getting Started
-
-Code is up now, ⭐ (Star) the repo to receive updates
-
-Replit and streamlit version coming soon
-
-Follow [Anil Chandra Naidu Matcha](https://twitter.com/matchaman11) on twitter for updates
-
-Subscribe to https://www.youtube.com/@AnilChandraNaiduMatcha for more such video tutorials
-
 ### How to run ? (Things might change based on OS)
 
 1. Create a virtual environment in python https://docs.python.org/3/library/venv.html
